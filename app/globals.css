@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+.card {
+  @apply rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200;
+}
+
+.btn {
+  @apply rounded-xl px-4 py-2 text-sm font-semibold;
+}
+
+.btn-primary {
+  @apply btn bg-brand-500 text-white hover:bg-brand-700;
+}
+
+.btn-secondary {
+  @apply btn bg-slate-100 text-slate-700 hover:bg-slate-200;
+}
